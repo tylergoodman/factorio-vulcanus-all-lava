@@ -1,0 +1,12 @@
+{
+  "name": "vulcanus-all-lava",
+  "version": "0.1.0",
+  "title": "Vulcanus All Lava",
+  "author": "tylergoodman",
+  "description": "Makes Vulcanus terrain consist entirely of lava.",
+  "dependencies": [
+    "base",
+    "space-age"
+  ],
+  "factorio_version": "2.0"
+}
